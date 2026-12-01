@@ -1,6 +1,46 @@
 {
-  "generated_at": "2026-11-30T01:46:30.349243+00:00",
+  "generated_at": "2026-12-01T02:20:33.018281+00:00",
   "articles": [
+    {
+      "id": "50a73485c4ade311a49f",
+      "title": "Otoy releases OctaneRender 2027.1",
+      "summary": "Major release of the GPU renderer adds neural rendering, SDF-to-mesh baking and a new Physical Optics material. See all the changes.",
+      "url": "https://www.cgchannel.com/2026/11/otoy-releases-octanerender-2027-1-2/",
+      "source": "CG Channel — Releases",
+      "category": "tools",
+      "kind": "release",
+      "published": "2026-11-30T15:49:59+00:00",
+      "score": 80,
+      "evaluation": "keyword_heuristic",
+      "use_case": "制作ソフトの新バージョン・新機能を確認できます。対応環境は提供元で確認してください。",
+      "caution": "キーワードによる自動評価です。内容の正確性や再現性は未検証です。",
+      "demo": false,
+      "title_original": "Otoy releases OctaneRender 2027.1",
+      "title_ja": "Otoy リリース OctaneRender 2027.1",
+      "summary_original": "Major release of the GPU renderer adds neural rendering, SDF-to-mesh baking and a new Physical Optics material. See all the changes",
+      "summary_ja": "GPUレンダラーのメジャーリリースでは、ニューラルレンダリング、SDF-to-meshベーキング、および新しい物理光学材料を追加します。 すべての変更を見る",
+      "translation": "argos_machine_translation"
+    },
+    {
+      "id": "b2d08929e66fd5484280",
+      "title": "Maxon releases Cinema 4D 2027.1 with new AI workflows",
+      "summary": "3D animation and motion graphics software gets new Agentic licenses and integrates with Maxon's new online generative AI platform.",
+      "url": "https://www.cgchannel.com/2026/11/maxon-releases-cinema-4d-2027-1-with-new-ai-workflows/",
+      "source": "CG Channel — Releases",
+      "category": "tools",
+      "kind": "release",
+      "published": "2026-11-30T04:30:49+00:00",
+      "score": 80,
+      "evaluation": "keyword_heuristic",
+      "use_case": "制作ソフトの新バージョン・新機能を確認できます。対応環境は提供元で確認してください。",
+      "caution": "キーワードによる自動評価です。内容の正確性や再現性は未検証です。",
+      "demo": false,
+      "title_original": "Maxon releases Cinema 4D 2027.1 with new AI workflows",
+      "title_ja": "Maxonは、新しいAIワークフローでシネマ4D 2027.1をリリース",
+      "summary_original": "3D animation and motion graphics software gets new Agentic licenses and integrates with Maxon's new online generative AI platform",
+      "summary_ja": "3Dアニメーションとモーショングラフィックスソフトウェアは、新しいAgenticライセンスを取得し、Maxonの新しいオンラインジェネレーションAIプラットフォームと統合",
+      "translation": "argos_machine_translation"
+    },
     {
       "id": "47c3817db9089ab9786a",
       "title": "OctaneStudio+ 2027 launches with Greyscalegorilla x KitBash3D",
@@ -400,7 +440,7 @@
     {
       "name": "CG Channel — Releases",
       "status": "ok",
-      "items": 1,
+      "items": 5,
       "scanned": 10
     },
     {
