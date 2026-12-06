@@ -1,6 +1,26 @@
 {
-  "generated_at": "2026-12-05T01:50:41.411511+00:00",
+  "generated_at": "2026-12-06T01:38:09.588901+00:00",
   "articles": [
+    {
+      "id": "6a8b55f5637be7bdf56b",
+      "title": "Territory Studio Announces Global Leadership Team",
+      "summary": "From the release: Global design and visual effects studio Territory Studio is now owned and led by Marti Romances, who built and led its U.S. operations. He is supported by Luke Kaile and Dorian Thomas, who lead the London studio. [Watch] The post Territory Studio Announces Global Leadership Team appeared first on Motion design - STASH .",
+      "url": "https://www.stashmedia.tv/territory-studio-announces-global-leadership-team/",
+      "source": "Stash — Studio Films",
+      "category": "design",
+      "kind": "studio",
+      "published": "2026-12-05T13:41:52+00:00",
+      "score": 78,
+      "evaluation": "keyword_heuristic",
+      "use_case": "スタジオ作品の演出・質感・モーション表現を制作の参考にできます。",
+      "caution": "キーワードによる自動評価です。内容の正確性や再現性は未検証です。",
+      "demo": false,
+      "title_original": "Territory Studio Announces Global Leadership Team",
+      "title_ja": "Territory Studioがグローバル・リーダーシップ・チームを発表",
+      "summary_original": "From the release: Global design and visual effects studio Territory Studio is now owned and led by Marti Romances, who built and led its U.S. operations. He is supported by Luke Kaile and Dorian Thomas, who lead the London studio. [Watch] The post Territory Studio Announces Global Leadership Team appeared first on Motion design - STASH",
+      "summary_ja": "リリースから:グローバルデザインとビジュアルエフェクトスタジオのTerritory Studioは、米国のオペレーションを築き、主導するMarti Romancesが所有・運営している。 ロンドンのスタジオを率いるルーク・カイレとドリアン・トーマスがサポートしています。 [見る] ポスト・テリトリー・スタジオがグローバル・リーダーシップ・チームは、モーション・デザインに初登場 - STASH",
+      "translation": "argos_machine_translation"
+    },
     {
       "id": "50a73485c4ade311a49f",
       "title": "Otoy releases OctaneRender 2027.1",
@@ -442,7 +462,7 @@
     {
       "name": "Stash — Studio Films",
       "status": "ok",
-      "items": 0,
+      "items": 1,
       "scanned": 6
     },
     {
