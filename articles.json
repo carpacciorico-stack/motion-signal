@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:40:53.930488+00:00",
+  "generated_at": "2026-12-10T14:35:16.762328+00:00",
   "articles": [
     {
       "id": "6a8b55f5637be7bdf56b",
@@ -449,7 +449,7 @@
       "name": "Adobe公式ニュース",
       "status": "ok",
       "items": 3,
-      "scanned": 14
+      "scanned": 15
     },
     {
       "name": "CG Channel — Releases",
@@ -460,7 +460,7 @@
     {
       "name": "Stash — Studio Films",
       "status": "ok",
-      "items": 1,
+      "items": 0,
       "scanned": 6
     },
     {
