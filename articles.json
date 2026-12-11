@@ -1,6 +1,46 @@
 {
-  "generated_at": "2026-12-10T14:35:16.762328+00:00",
+  "generated_at": "2026-12-11T15:22:41.775939+00:00",
   "articles": [
+    {
+      "id": "14854b6060f58d62dc05",
+      "title": "Insydium releases NeXus 2026.1 for Blender and Cinema 4D",
+      "summary": "Massive update to the multiphysics add-on adds multi-materials, unified dynamics, and new destruction, liquid and fire simulation tools.",
+      "url": "https://www.cgchannel.com/2026/12/insydium-releases-nexus-2026-1/",
+      "source": "CG Channel — Releases",
+      "category": "tools",
+      "kind": "release",
+      "published": "2026-12-11T07:30:32+00:00",
+      "score": 80,
+      "evaluation": "keyword_heuristic",
+      "use_case": "制作ソフトの新バージョン・新機能を確認できます。対応環境は提供元で確認してください。",
+      "caution": "キーワードによる自動評価です。内容の正確性や再現性は未検証です。",
+      "demo": false,
+      "title_original": "Insydium releases NeXus 2026.1 for Blender and Cinema 4D",
+      "title_ja": "Insydium リリース NeXus 2026.1 ブレンダーとシネマ 4D",
+      "summary_original": "Massive update to the multiphysics add-on adds multi-materials, unified dynamics, and new destruction, liquid and fire simulation tools",
+      "summary_ja": "マルチフィジックスアドオンへの大規模なアップデートは、マルチマテリアル、ユニファイドダイナミクス、新しい破壊、液体および火災シミュレーションツールを追加します。",
+      "translation": "argos_machine_translation"
+    },
+    {
+      "id": "83447fbecabf301c33c6",
+      "title": "Maxon releases Redshift 2027.1",
+      "summary": "Big update to the GPU renderer adds a new Boolean Clipper for cutaway renders, and updates the Fur procedural and Redshift Live.",
+      "url": "https://www.cgchannel.com/2026/12/maxon-releases-redshift-2027-1/",
+      "source": "CG Channel — Releases",
+      "category": "tools",
+      "kind": "release",
+      "published": "2026-12-10T12:24:28+00:00",
+      "score": 80,
+      "evaluation": "keyword_heuristic",
+      "use_case": "制作ソフトの新バージョン・新機能を確認できます。対応環境は提供元で確認してください。",
+      "caution": "キーワードによる自動評価です。内容の正確性や再現性は未検証です。",
+      "demo": false,
+      "title_original": "Maxon releases Redshift 2027.1",
+      "title_ja": "Maxon リリース Redshift 2027.1",
+      "summary_original": "Big update to the GPU renderer adds a new Boolean Clipper for cutaway renders, and updates the Fur procedural and Redshift Live",
+      "summary_ja": "GPU のレンダラーへの大きなアップデートは、新しいブーリアン・クリッパーを追加し、Fur の手続きと Redshift Live を更新します。",
+      "translation": "argos_machine_translation"
+    },
     {
       "id": "6a8b55f5637be7bdf56b",
       "title": "Territory Studio Announces Global Leadership Team",
@@ -454,7 +494,7 @@
     {
       "name": "CG Channel — Releases",
       "status": "ok",
-      "items": 1,
+      "items": 2,
       "scanned": 10
     },
     {
