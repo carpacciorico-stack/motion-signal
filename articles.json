@@ -1,6 +1,26 @@
 {
-  "generated_at": "2026-12-13T13:36:05.405591+00:00",
+  "generated_at": "2026-12-14T14:29:01.638670+00:00",
   "articles": [
+    {
+      "id": "be09330e1500c5a55a8f",
+      "title": "Adobe releases Substance 3D Designer 16.1",
+      "summary": "Material-authoring software for games and VFX gets MaterialX support and a new look for the node graph. Check out the other changes.",
+      "url": "https://www.cgchannel.com/2026/12/adobe-releases-substance-3d-designer-16-1/",
+      "source": "CG Channel — Releases",
+      "category": "tools",
+      "kind": "release",
+      "published": "2026-12-14T07:49:22+00:00",
+      "score": 80,
+      "evaluation": "keyword_heuristic",
+      "use_case": "制作ソフトの新バージョン・新機能を確認できます。対応環境は提供元で確認してください。",
+      "caution": "キーワードによる自動評価です。内容の正確性や再現性は未検証です。",
+      "demo": false,
+      "title_original": "Adobe releases Substance 3D Designer 16.1",
+      "title_ja": "AdobeがSubstance 3D Designer 16.1をリリース",
+      "summary_original": "Material-authoring software for games and VFX gets MaterialX support and a new look for the node graph. Check out the other changes",
+      "summary_ja": "ゲームとVFXのマテリアルオーサリングソフトウェアは、MaterialXサポートとノードグラフの新しい外観を取得します。 その他の変更を確認する",
+      "translation": "argos_machine_translation"
+    },
     {
       "id": "14854b6060f58d62dc05",
       "title": "Insydium releases NeXus 2026.1 for Blender and Cinema 4D",
@@ -15,9 +35,7 @@
       "use_case": "制作ソフトの新バージョン・新機能を確認できます。対応環境は提供元で確認してください。",
       "caution": "キーワードによる自動評価です。内容の正確性や再現性は未検証です。",
       "demo": false,
-      "title_original": "Insydium releases NeXus 2026.1 for Blender and Cinema 4D",
       "title_ja": "Insydium リリース NeXus 2026.1 ブレンダーとシネマ 4D",
-      "summary_original": "Massive update to the multiphysics add-on adds multi-materials, unified dynamics, and new destruction, liquid and fire simulation tools",
       "summary_ja": "マルチフィジックスアドオンへの大規模なアップデートは、マルチマテリアル、ユニファイドダイナミクス、新しい破壊、液体および火災シミュレーションツールを追加します。",
       "translation": "argos_machine_translation"
     },
@@ -35,9 +53,7 @@
       "use_case": "制作ソフトの新バージョン・新機能を確認できます。対応環境は提供元で確認してください。",
       "caution": "キーワードによる自動評価です。内容の正確性や再現性は未検証です。",
       "demo": false,
-      "title_original": "Maxon releases Redshift 2027.1",
       "title_ja": "Maxon リリース Redshift 2027.1",
-      "summary_original": "Big update to the GPU renderer adds a new Boolean Clipper for cutaway renders, and updates the Fur procedural and Redshift Live",
       "summary_ja": "GPU のレンダラーへの大きなアップデートは、新しいブーリアン・クリッパーを追加し、Fur の手続きと Redshift Live を更新します。",
       "translation": "argos_machine_translation"
     },
@@ -494,7 +510,7 @@
     {
       "name": "CG Channel — Releases",
       "status": "ok",
-      "items": 1,
+      "items": 3,
       "scanned": 10
     },
     {
