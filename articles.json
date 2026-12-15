@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:29:01.638670+00:00",
+  "generated_at": "2026-12-15T19:39:27.912026+00:00",
   "articles": [
     {
       "id": "be09330e1500c5a55a8f",
@@ -15,9 +15,7 @@
       "use_case": "制作ソフトの新バージョン・新機能を確認できます。対応環境は提供元で確認してください。",
       "caution": "キーワードによる自動評価です。内容の正確性や再現性は未検証です。",
       "demo": false,
-      "title_original": "Adobe releases Substance 3D Designer 16.1",
       "title_ja": "AdobeがSubstance 3D Designer 16.1をリリース",
-      "summary_original": "Material-authoring software for games and VFX gets MaterialX support and a new look for the node graph. Check out the other changes",
       "summary_ja": "ゲームとVFXのマテリアルオーサリングソフトウェアは、MaterialXサポートとノードグラフの新しい外観を取得します。 その他の変更を確認する",
       "translation": "argos_machine_translation"
     },
