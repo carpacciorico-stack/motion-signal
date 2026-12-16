@@ -1,6 +1,26 @@
 {
-  "generated_at": "2026-12-15T19:39:27.912026+00:00",
+  "generated_at": "2026-12-16T11:48:51.003304+00:00",
   "articles": [
+    {
+      "id": "f6cbf7eaae2d372ebd93",
+      "title": "Escape Motions releases Rebelle 8.5 with a new Linux edition",
+      "summary": "Check out the latest features in the professional natural media painting software - now available for Linux as well as Windows and macOS.",
+      "url": "https://www.cgchannel.com/2026/12/escape-motions-releases-rebelle-8/",
+      "source": "CG Channel — Releases",
+      "category": "tools",
+      "kind": "release",
+      "published": "2026-12-16T04:30:31+00:00",
+      "score": 80,
+      "evaluation": "keyword_heuristic",
+      "use_case": "制作ソフトの新バージョン・新機能を確認できます。対応環境は提供元で確認してください。",
+      "caution": "キーワードによる自動評価です。内容の正確性や再現性は未検証です。",
+      "demo": false,
+      "title_original": "Escape Motions releases Rebelle 8.5 with a new Linux edition",
+      "title_ja": "Escape Motions が新しい Linux 版で Rebelle 8.5 をリリース",
+      "summary_original": "Check out the latest features in the professional natural media painting software - now available for Linux as well as Windows and macOS",
+      "summary_ja": "プロの自然メディア塗装ソフトウェアで最新の機能をチェック - Linux や Windows および macOS で利用可能になりました",
+      "translation": "argos_machine_translation"
+    },
     {
       "id": "be09330e1500c5a55a8f",
       "title": "Adobe releases Substance 3D Designer 16.1",
