@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:11:38.622363+00:00",
+  "generated_at": "2026-12-27T05:59:11.234171+00:00",
   "articles": [
     {
       "id": "f6cbf7eaae2d372ebd93",
@@ -523,12 +523,12 @@
       "name": "Adobe公式ニュース",
       "status": "ok",
       "items": 3,
-      "scanned": 15
+      "scanned": 13
     },
     {
       "name": "CG Channel — Releases",
       "status": "ok",
-      "items": 1,
+      "items": 0,
       "scanned": 10
     },
     {
